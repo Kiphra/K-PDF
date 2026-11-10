@@ -1,6 +1,7 @@
-• OCR now reads JPG/PNG images, not just PDFs
-• Sign once, reuse saved signatures
-• Scan to PDF: auto black-and-white threshold and contrast controls
-• N-Up imposition: Cut & Stack booklets (LTR/RTL), auto-rotate fill, page numbers
-• Tools remember your last settings
-• Stability fixes: fewer out-of-memory crashes in merge, unlock, compress and print
+• Welcome to K-PDF by Kiphra! Sleek obsidian & crimson design
+• ML Kit OCR: Extract text from PDFs and images on-device
+• Smart Document Scanner: 4-point perspective warp & edge detection
+• Print Imposition: Booklet creation (N-Up, Cut & Stack, 2-Up, 4-Up)
+• Digital Signatures: Sign once, reuse saved signatures
+• 100% On-Device Privacy: Zero files leave your phone
+• Performance & memory optimizations across all 20+ PDF tools
