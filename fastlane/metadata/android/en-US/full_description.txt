@@ -1,16 +1,49 @@
-K-PDF: PDF Editor & Tools is a comprehensive, offline-first PDF and image manipulation powerhouse for Android, developed and published by Kiphra.
+Looking for a fast, private, all-in-one PDF editor and document scanner for Android?
 
-Features include:
-* Merge multiple PDFs into one seamless document
-* Split PDF into separate individual documents
-* Compress PDF with granular quality presets to reduce file size
-* Scan documents to PDF using camera with edge perspective crop
-* Convert PDF pages to high-resolution images & Images to PDF
-* Reorder, rotate, delete, and extract specific pages
-* Digital signatures & watermarking (text or logo)
-* Password protect PDFs (encrypt with 128/256-bit security & unlock)
-* On-device OCR text recognition & extraction
-* View and edit PDF metadata (title, author, subject, keywords)
-* Advanced Print Imposition (booklet formatting, N-Up layout)
-* Image editing tools (compress, crop, resize, convert formats)
-* Privacy-first offline architecture: documents never leave your device
+K-PDF: PDF Editor & Tools by Kiphra is the ultimate offline PDF toolkit designed for students, professionals, and power users. Scan documents, edit, merge, split, compress, sign, convert, and extract text with Google ML Kit OCR — all 100% on your device with zero cloud uploads.
+
+📄 POWERFUL PDF TOOLS & EDITING
+
+• Merge & Combine PDFs: Join multiple PDF files, lecture notes, or reports into one organized document in seconds.
+• Split & Extract Pages: Split large PDF files by page ranges or extract specific pages with pinpoint accuracy.
+• Compress PDF (Reduce File Size): Shrink large PDFs for email, WhatsApp, or job portals without losing readable quality. Multiple compression presets available.
+• Reorder, Rotate & Delete: Rearrange pages with an intuitive drag-and-drop grid. Rotate upside-down scans and delete unnecessary pages.
+• Page Numbering & Watermark: Add professional page numbers (header/footer) or customizable text and logo watermarks for copyright protection.
+
+📷 SMART DOCUMENT SCANNER (CAM SCANNER)
+
+• Scan to PDF: Turn your phone camera into a high-resolution portable document scanner.
+• Auto-Edge Detection & Perspective Warp: 4-point smart crop automatically straightens receipts, IDs, contracts, and whiteboards.
+• Document Filters: Enhance scans with Black & White, Grayscale, Contrast boost, and clean document color presets.
+
+🔍 ON-DEVICE OCR (EXTRACT TEXT)
+
+• Optical Character Recognition (OCR): Powered by Google ML Kit on-device machine learning.
+• Extract Text from PDF & Images: Turn scanned pages, receipts, and photos (JPG, PNG) into editable, searchable text offline.
+• Copy or Export: Instantly copy extracted text to your clipboard or share with any note-taking app.
+
+✍️ SIGN, PROTECT & EDIT
+
+• Sign PDF (Digital Signatures): Draw, save, and reuse your signature. Place and resize signatures anywhere on forms and legal contracts.
+• Lock PDF (Encrypt Password): Protect sensitive files with strong 128-bit and 256-bit AES encryption.
+• Unlock PDF: Remove passwords from protected PDFs that you own for quick access.
+• Edit Metadata: View and modify title, author, subject, and keywords.
+
+🔄 PDF CONVERTER & IMAGE TOOLS
+
+• Image to PDF (JPG / PNG to PDF): Convert photos, galleries, or scanned images into a single clean PDF document.
+• PDF to Image: Render PDF pages into high-resolution JPG or PNG images.
+• Image Toolkit: Built-in image compression, cropping, resizing, and format conversion.
+
+🖨️ PRINT IMPOSITION STUDIO (BOOKLET MAKER)
+
+• N-Up Printing: Fit 2, 4, or more pages per sheet for compact handouts and study material.
+• Booklet Creation: Cut & Stack and booklet imposition layouts with LTR (Left-to-Right) and RTL (Right-to-Left) sheet sequencing.
+
+🔒 100% PRIVATE & OFFLINE-FIRST
+
+• Zero Cloud Uploads: Every single operation happens locally on your Android device. Your sensitive financial documents, contracts, and medical records never touch external servers.
+• No Account or Sign-Up Needed: Open K-PDF and start working immediately.
+• Fast & Lightweight: Engineered in Kotlin with a sleek obsidian and crimson dark mode aesthetic.
+
+Download K-PDF: PDF Editor & Tools today — the private, professional, all-in-one PDF solution by Kiphra.

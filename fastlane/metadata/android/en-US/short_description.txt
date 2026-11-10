@@ -1,1 +1,1 @@
-All-in-one offline PDF editor, scanner, compressor, and toolkit by Kiphra.
+Fast offline PDF editor, document scanner, OCR, compressor, merge & sign tool.
