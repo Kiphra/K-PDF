@@ -97,16 +97,17 @@ android {
             // Enable signing for CI builds or when keystore exists
             val isCi = System.getenv("CI") == "true"
             val keystorePath = System.getenv("ANDROID_KEYSTORE_FILE") ?: "keystore.jks"
-            val keystoreFile = file(keystorePath)
+            val keystoreFile = if (file(keystorePath).exists()) file(keystorePath) else rootProject.file(keystorePath)
+            val hasKeystore = keystoreFile.exists() || rootProject.file("keystore.properties").exists()
 
             if (isCi && keystoreFile.exists()) {
                 println("CI build detected with keystore - enabling signing")
                 signingConfig = signingConfigs.getByName("release")
-            } else if (keystoreFile.exists() && !isCi) {
+            } else if (hasKeystore && !isCi) {
                 println("Local build with keystore - enabling signing")
                 signingConfig = signingConfigs.getByName("release")
             } else {
-                println("No keystore found or F-Droid build - skipping signing")
+                println("No keystore found - skipping signing")
             }
             proguardFiles(
                 getDefaultProguardFile("proguard-android-optimize.txt"),
