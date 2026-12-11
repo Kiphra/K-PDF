@@ -71,6 +71,8 @@ fun getOperationIcon(operationType: OperationType): ImageVector {
         OperationType.HTML_TO_PDF -> Icons.Default.Code
         OperationType.EXTRACT_TEXT -> Icons.Default.TextSnippet
         OperationType.WATERMARK -> Icons.Default.WaterDrop
+        OperationType.REMOVE_WATERMARK -> Icons.Default.LayersClear
+        OperationType.PIPELINE -> Icons.Default.AccountTree
         OperationType.FLATTEN -> Icons.Default.LayersClear
         OperationType.SIGN -> Icons.Default.Draw
         OperationType.FILL_FORMS -> Icons.Default.EditNote

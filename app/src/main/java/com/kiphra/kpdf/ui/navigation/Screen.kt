@@ -59,6 +59,8 @@ sealed class Screen(val route: String) {
     object HtmlToPdf : Screen("html_to_pdf")
     object ExtractText : Screen("extract_text")
     object Watermark : Screen("watermark")
+    object RemoveWatermark : Screen("remove_watermark")
+    object Pipeline : Screen("pipeline")
     object Flatten : Screen("flatten")
     object SignPdf : Screen("sign_pdf")
     object FillForms : Screen("fill_forms")
@@ -105,6 +107,8 @@ sealed class Screen(val route: String) {
                 "lock" -> Security
                 "unlock" -> Unlock
                 "watermark" -> Watermark
+                "remove_watermark" -> RemoveWatermark
+                "pipeline" -> Pipeline
                 "sign" -> SignPdf
                 "image_compress" -> ImageTools
                 "image_resize" -> ImageTools
@@ -160,6 +164,8 @@ sealed class Screen(val route: String) {
                 "View Document" -> DocViewer
                 "Extract Text" -> ExtractText
                 "Add Watermark" -> Watermark
+                "Remove Watermark" -> RemoveWatermark
+                "PDF Pipeline" -> Pipeline
                 "Flatten PDF" -> Flatten
                 "Sign PDF" -> SignPdf
                 "Fill Forms" -> FillForms

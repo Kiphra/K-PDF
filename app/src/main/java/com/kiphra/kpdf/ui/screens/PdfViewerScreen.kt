@@ -545,6 +545,22 @@ fun PdfViewerScreen(
                                     onNavigateToTool?.invoke("watermark", pdfUri, pdfName)
                                 }
                             )
+                            DropdownMenuItem(
+                                text = { Text(stringResource(R.string.tool_remove_watermark)) },
+                                leadingIcon = { Icon(Icons.Default.LayersClear, null) },
+                                onClick = {
+                                    showMenu = false
+                                    onNavigateToTool?.invoke("remove_watermark", pdfUri, pdfName)
+                                }
+                            )
+                            DropdownMenuItem(
+                                text = { Text(stringResource(R.string.tool_pipeline)) },
+                                leadingIcon = { Icon(Icons.Default.AccountTree, null) },
+                                onClick = {
+                                    showMenu = false
+                                    onNavigateToTool?.invoke("pipeline", pdfUri, pdfName)
+                                }
+                            )
                         }
                         }
                     },

@@ -186,6 +186,8 @@ private fun navigateToPdfTool(
     when (tool) {
         "compress" -> safeNavigate(navController, "compress?uri=$encodedUri&name=$encodedName")
         "watermark" -> safeNavigate(navController, "watermark?uri=$encodedUri&name=$encodedName")
+        "remove_watermark" -> safeNavigate(navController, "remove_watermark?uri=$encodedUri&name=$encodedName")
+        "pipeline" -> safeNavigate(navController, "pipeline?uri=$encodedUri&name=$encodedName")
         else -> {}
     }
 }
@@ -807,6 +809,58 @@ fun AppNavigation(
                 val uri = if (uriString.isNotEmpty()) Uri.parse(uriString) else null
                 
                 WatermarkScreen(
+                    onNavigateBack = { navController.popBackStack() },
+                    initialUri = uri,
+                    initialName = if (name.isNotEmpty()) Uri.decode(name) else null
+                )
+            }
+
+            composable(
+                route = "remove_watermark?uri={uri}&name={name}",
+                arguments = listOf(
+                    navArgument("uri") {
+                        type = NavType.StringType
+                        nullable = true
+                        defaultValue = null
+                    },
+                    navArgument("name") {
+                        type = NavType.StringType
+                        nullable = true
+                        defaultValue = null
+                    }
+                )
+            ) { backStackEntry ->
+                val uriString = backStackEntry.arguments?.getString("uri") ?: ""
+                val name = backStackEntry.arguments?.getString("name") ?: ""
+                val uri = if (uriString.isNotEmpty()) Uri.parse(uriString) else null
+
+                RemoveWatermarkScreen(
+                    onNavigateBack = { navController.popBackStack() },
+                    initialUri = uri,
+                    initialName = if (name.isNotEmpty()) Uri.decode(name) else null
+                )
+            }
+
+            composable(
+                route = "pipeline?uri={uri}&name={name}",
+                arguments = listOf(
+                    navArgument("uri") {
+                        type = NavType.StringType
+                        nullable = true
+                        defaultValue = null
+                    },
+                    navArgument("name") {
+                        type = NavType.StringType
+                        nullable = true
+                        defaultValue = null
+                    }
+                )
+            ) { backStackEntry ->
+                val uriString = backStackEntry.arguments?.getString("uri") ?: ""
+                val name = backStackEntry.arguments?.getString("name") ?: ""
+                val uri = if (uriString.isNotEmpty()) Uri.parse(uriString) else null
+
+                PipelineScreen(
                     onNavigateBack = { navController.popBackStack() },
                     initialUri = uri,
                     initialName = if (name.isNotEmpty()) Uri.decode(name) else null

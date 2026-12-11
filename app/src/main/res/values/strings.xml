@@ -664,4 +664,18 @@ Saved to: %1$s</string>
     <!-- Print & Imposition Studio -->
     <string name="tool_print_studio">Print Studio</string>
     <string name="desc_print_studio">Booklets, N-up grids, cards, bleeds and crop marks</string>
+
+    <!-- Remove Watermark -->
+    <string name="tool_remove_watermark">Remove Watermark</string>
+    <string name="desc_remove_watermark">Strip watermark text, layers &amp; overlays</string>
+    <string name="remove_watermark_scanning">Scanning PDF for watermark elements…</string>
+    <string name="remove_watermark_none_detected">No obvious watermark elements detected automatically. Enter custom text or enable overlay rules below.</string>
+    <string name="remove_watermark_target_text_label">Watermark Text to Remove</string>
+    <string name="remove_watermark_progress">Removing watermarks… %1$d%%</string>
+
+    <!-- PDF Pipeline -->
+    <string name="tool_pipeline">PDF Pipeline</string>
+    <string name="desc_pipeline">Chain multiple PDF tools into reusable workflows</string>
+    <string name="pipeline_empty_steps">No steps in pipeline yet</string>
+    <string name="pipeline_run_button">Run Pipeline</string>
 </resources>

@@ -859,6 +859,15 @@ fun getAllTools(): List<ToolItem> = listOf(
         section = ToolSection.QUICK_ACTIONS,
         screen = Screen.Convert
     ),
+    ToolItem(
+        id = "pipeline",
+        code = "PIPE",
+        titleResId = R.string.tool_pipeline,
+        descResId = R.string.desc_pipeline,
+        icon = Icons.Default.AccountTree,
+        section = ToolSection.QUICK_ACTIONS,
+        screen = Screen.Pipeline
+    ),
 
     // 02 // ORGANIZE & EDIT
     ToolItem(
@@ -972,6 +981,15 @@ fun getAllTools(): List<ToolItem> = listOf(
         icon = Icons.Default.WaterDrop,
         section = ToolSection.SECURITY,
         screen = Screen.Watermark
+    ),
+    ToolItem(
+        id = "remove_watermark",
+        code = "CLEAN",
+        titleResId = R.string.tool_remove_watermark,
+        descResId = R.string.desc_remove_watermark,
+        icon = Icons.Default.LayersClear,
+        section = ToolSection.SECURITY,
+        screen = Screen.RemoveWatermark
     ),
     ToolItem(
         id = "sign",
